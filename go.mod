@@ -1,6 +1,6 @@
 module github.com/sapslaj/gobw
 
-go 1.20
+go 1.25.0
 
 require (
 	github.com/atotto/clipboard v0.1.4
@@ -23,7 +23,7 @@ require (
 	github.com/muesli/termenv v0.14.0 // indirect
 	github.com/rivo/uniseg v0.2.0 // indirect
 	github.com/sahilm/fuzzy v0.1.0 // indirect
-	golang.org/x/sync v0.1.0 // indirect
+	golang.org/x/sync v0.21.0 // indirect
 	golang.org/x/sys v0.6.0 // indirect
-	golang.org/x/text v0.8.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
